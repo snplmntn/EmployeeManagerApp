@@ -3,6 +3,8 @@
   <PropertyGroup>
     <TargetFramework>net8.0</TargetFramework>
     <Nullable>enable</Nullable>
+    <!-- Keep the test project's files out of the web app's build -->
+    <DefaultItemExcludes>$(DefaultItemExcludes);EmployeeManagerApp.Tests/**</DefaultItemExcludes>
     <ImplicitUsings>enable</ImplicitUsings>
   </PropertyGroup>
 
